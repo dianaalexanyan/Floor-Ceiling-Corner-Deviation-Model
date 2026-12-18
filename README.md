@@ -1,8 +1,8 @@
-![Floor and ceiling corners: average floor deviation against ceiling deviation](docs/banner.png)
+![Room corners: average floor deviation against ceiling deviation](docs/banner.png)
 
 # Floor and ceiling corner deviation
 
-![Python](docs/badges/python-0b6672.svg) ![pandas](docs/badges/pandas-0b6672.svg) ![scikit-learn](docs/badges/scikit-learn-0b6672.svg) ![Jupyter](docs/badges/jupyter-0b6672.svg)
+![Python](docs/badges/python-59636e.svg) ![pandas](docs/badges/pandas-59636e.svg) ![scikit-learn](docs/badges/scikit-learn-59636e.svg) ![Jupyter](docs/badges/jupyter-59636e.svg)
 
 A practice analysis from 2024. The data compares corners that a model found in rooms with the correct ones, and gives the deviation for floors and ceilings.
 
